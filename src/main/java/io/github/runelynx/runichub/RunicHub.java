@@ -66,8 +66,7 @@ public class RunicHub extends JavaPlugin implements PluginMessageListener, Liste
 			p.sendMessage(ChatColor.LIGHT_PURPLE + "" + ChatColor.ITALIC + "...starting up RunicHub plugin...");
 		}
 
-		rankColors.put("default", ChatColor.BLUE);
-		rankColors.put("builder", ChatColor.BLUE);
+		rankColors.put("default", ChatColor.DARK_GRAY); // Hub default rank is "Wanderer"
 		rankColors.put("wanderer", ChatColor.DARK_GRAY);
 		rankColors.put("staff", ChatColor.DARK_RED);
 		rankColors.put("staff+", ChatColor.DARK_RED);
